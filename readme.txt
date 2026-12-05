@@ -29,29 +29,38 @@ DuckDB
 
 SQL
 
-Estrutura do projeto
 
 observatorio_climatico/
+│
 ├── data/
-│   ├── processed/
-│   │   └── dados_tratados.csv
-│   └── raw/
-│       └── dados_originais.json
+│   ├── raw/
+│   │   └── dados_originais.json
+│   │
+│   └── processed/
+│       └── dados_tratados.csv
+│
 ├── database/
 │   └── observatorio.duckdb
+│
+├── secrets/
+│   └── .env
+│
 ├── src/
+│   ├── __init__.py
 │   ├── analise.py
 │   ├── armazenamento.py
 │   ├── coleta.py
+│   ├── config.py
 │   ├── constants.py
 │   └── tratamento.py
-├── .gitignore
+│
 ├── connect_database.py
 ├── dashboard.py
 ├── main.py
-├── readme.txt
+├── validacao.py
 ├── requirements.txt
-└── validacao.py
+├── .gitignore
+└── readme.txt
 
 Execução
 
