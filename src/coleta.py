@@ -1,23 +1,7 @@
 import requests
 import json
 from pathlib import Path
-
-url = "https://archive-api.open-meteo.com/v1/archive"
-
-parameters = {
-    "latitude": -15.6014,
-    "longitude": -56.0979,
-    "start_date": "2026-10-01",
-    "end_date": "2026-10-31",
-    "daily": [
-        "temperature_2m_min",
-        "temperature_2m_max",
-        "precipitation_sum",
-    ],
-    "timezone": "America/Cuiaba",
-}
-
-
+from constants import url, parameters
 
 def coletar_dados():
     response = requests.get(url, params=parameters)

@@ -32,28 +32,26 @@ SQL
 Estrutura do projeto
 
 observatorio_climatico/
-│
 ├── data/
-│   ├── raw/
-│   │   └── dados_originais.json
-│   └── processed/
-│       └── dados_tratados.csv
-│
+│   ├── processed/
+│   │   └── dados_tratados.csv
+│   └── raw/
+│       └── dados_originais.json
 ├── database/
 │   └── observatorio.duckdb
-│
 ├── src/
-│   ├── coleta.py
-│   ├── tratamento.py
+│   ├── analise.py
 │   ├── armazenamento.py
-│   └── analise.py
-│
-├── docs/
-│   └── escopo-1/
-│       └── AE2/
-│
+│   ├── coleta.py
+│   ├── constants.py
+│   └── tratamento.py
+├── .gitignore
+├── connect_database.py
+├── dashboard.py
+├── main.py
+├── readme.txt
 ├── requirements.txt
-└── .gitignore
+└── validacao.py
 
 Execução
 
@@ -74,9 +72,9 @@ Indicadores calculados para o período:
 
 Maior temperatura máxima: 39,5 °C.
 
-Temperatura média diária estimada: 28,87 °C.
+Temperatura média diária estimada: 28,85 °C.
 
-Precipitação acumulada: 95,0 mm.
+Precipitação acumulada: 83,80 mm.
 
 Limitações
 
